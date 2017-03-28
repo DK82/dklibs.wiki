@@ -2,8 +2,33 @@ A collection of usefull js functions.
 Look at this easy to follow .
 Enjoy!
 
+
 ** dk.array
-[[http://jsfiddle.net/dk82/hk9qfn5o/][JS Fiddle Example]]
+[[http://jsfiddle.net/dk82/hk9qfn5o/][JS Fiddle Examples]]
+#+BEGIN_SRC emacs-lisp 
+dk.array.exists(array,object) 
+#+END_SRC
+#+BEGIN_SRC emacs-lisp 
+dk.array.getItemIds(array) 
+#+END_SRC
+#+BEGIN_SRC emacs-lisp 
+dk.array.remove(array,object) 
+#+END_SRC
+#+BEGIN_SRC emacs-lisp 
+dk.array.startsWith(array,text,propertyName) 
+#+END_SRC
+#+BEGIN_SRC emacs-lisp 
+dk.array.startsWith(array,text,propertyName,maxCount) 
+#+END_SRC
+#+BEGIN_SRC emacs-lisp 
+dk.array.find(array,text,propertyName) 
+#+END_SRC
+#+BEGIN_SRC emacs-lisp 
+dk.array.find(array,text,propertyName,maxCount) 
+#+END_SRC
+#+BEGIN_SRC emacs-lisp 
+dk.array.distinct(array,propertyName) 
+#+END_SRC
 
 
 ** dk.highcharts
