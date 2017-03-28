@@ -1,8 +1,13 @@
 A collection of usefull js functions. 
-Look at this easy to follow [[https://jsfiddle.net/dk82/ryoscns1/][JS Fiddle Example]].
+Look at this easy to follow .
 Enjoy!
 
+** dk.array
+[[http://jsfiddle.net/dk82/hk9qfn5o/][JS Fiddle Example]]
+
+
 ** dk.highcharts
+[[http://jsfiddle.net/dk82/cbLk6s30/][JS Fiddle Example]]
 **** Declare the container that will hold your highchart
 #+BEGIN_SRC emacs-lisp
 <div id="container"></div>
