@@ -1,24 +1,26 @@
+A collection of usefull js functions
+
 ** dk.highcharts
-*** Declare the container that will hold your highchart
+**** Declare the container that will hold your highchart
 #+BEGIN_SRC emacs-lisp
 <div id="container"></div>
      #+END_SRC
      
-*** Initialize your highchart
+**** Initialize your highchart
 #+BEGIN_SRC emacs-lisp
 Highcharts.chart('container',...
      #+END_SRC
 
-*** Update the highchart legend 
-**** (true=vertical, false=horizontal)
+**** Update the highchart legend 
+***** (true=vertical, false=horizontal)
 #+BEGIN_SRC emacs-lisp
 dk.highcharts.setLegend(false, 'container');
      #+END_SRC
 
-*** EXAMPLE
+**** EXAMPLE
 https://jsfiddle.net/dk82/ryoscns1/
 
-*** DEPENDENCIES
+**** DEPENDENCIES
 jquery.js
 d3.js
 
