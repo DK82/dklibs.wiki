@@ -1,4 +1,6 @@
-A collection of usefull js functions
+A collection of usefull js functions. 
+Look at this easy to follow [[https://jsfiddle.net/dk82/ryoscns1/][JS Fiddle Example]].
+Enjoy!
 
 ** dk.highcharts
 **** Declare the container that will hold your highchart
@@ -16,9 +18,6 @@ Highcharts.chart('container',...
 #+BEGIN_SRC emacs-lisp
 dk.highcharts.setLegend(false, 'container');
      #+END_SRC
-
-**** EXAMPLE
-https://jsfiddle.net/dk82/ryoscns1/
 
 **** DEPENDENCIES
 jquery.js
